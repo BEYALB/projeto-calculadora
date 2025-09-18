@@ -30,6 +30,6 @@ function inverte(){
 
 function bemvinda(){
     let nome=window.prompt('Qual é o seu nome?')
-    window.alert(`Ola, ${nome}! seu nome e lindo :) `)
+    window.alert(`Ola, ${nome}! seu nome e lindo \n poder usar a calculadora a vontade :) `)
     botao.style.display = "none";
 }
